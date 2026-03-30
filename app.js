@@ -40,6 +40,9 @@ currentTrack = track
 document.getElementById("nowPlaying").innerText =
 track.artist + " - " + track.title
 
+document.getElementById("words").innerText =
+track.words
+
 }
 
 document.getElementById("playBtn").onclick=()=>{
